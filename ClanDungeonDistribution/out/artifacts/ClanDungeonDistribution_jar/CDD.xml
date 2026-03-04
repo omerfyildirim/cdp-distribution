@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\omerf\Desktop\Masaüstü Dosyaları\ClanDungeonDistribution\out\artifacts\ClanDungeonDistribution_jar\ClanDungeonDistribution.jar</jar>
+  <outfile>C:\Users\omerf\Desktop\Masaüstü Dosyaları\ClanDungeonDistribution\out\artifacts\ClanDungeonDistribution_jar\CDD.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>true</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\omerf\Desktop\Masaüstü Dosyaları\ClanDungeonDistribution\out\artifacts\ClanDungeonDistribution_jar\depositphotos_464936722-stock-illustration-kr-letter-logo-design-on.ico</icon>
+  <classPath>
+    <mainClass>org.example.ClanDungeonDistribution</mainClass>
+  </classPath>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>true</requiresJdk>
+    <requires64Bit>true</requires64Bit>
+    <minVersion>1.8.0</minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+  <splash>
+    <file>C:\Users\omerf\Desktop\Masaüstü Dosyaları\ClanDungeonDistribution\out\artifacts\ClanDungeonDistribution_jar\WhatsApp-Image-2026-01-26-at-02.21.03.bmp</file>
+    <waitForWindow>true</waitForWindow>
+    <timeout>60</timeout>
+    <timeoutErr>true</timeoutErr>
+  </splash>
+</launch4jConfig>

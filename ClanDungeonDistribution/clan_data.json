@@ -1,0 +1,261 @@
+{
+  "members": [
+    {
+      "name": "AYIBOGAN",
+      "totalAcp": 2686,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "MADJAY",
+      "totalAcp": 4570,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "NOTOR",
+      "totalAcp": 2265,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "KUNTEPER",
+      "totalAcp": 1635,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "StanislavBoris",
+      "totalAcp": 1539,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "SweetTerror",
+      "totalAcp": 1963,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "DonVitoCarleone",
+      "totalAcp": 644,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "NetherW0n",
+      "totalAcp": 1769,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "0nLy",
+      "totalAcp": 1550,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "LucashaZeno",
+      "totalAcp": 451,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "ByULUSALCI",
+      "totalAcp": 3600,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "PizoLLas",
+      "totalAcp": 1530,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "xTrafalgar",
+      "totalAcp": 3003,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "KarinRiverside",
+      "totalAcp": 2501,
+      "participationDays": [
+        "7"
+      ]
+    },
+    {
+      "name": "Zehir__",
+      "totalAcp": 3376,
+      "participationDays": []
+    },
+    {
+      "name": "Norsi",
+      "totalAcp": 720,
+      "participationDays": []
+    }
+  ],
+  "dungeonDays": [
+    {
+      "date": "2026-02-21",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 215000000,
+      "sideDropCoins": 0,
+      "participants": [
+        "StanislavBoris",
+        "NetherW0n",
+        "NOTOR",
+        "DonVitoCarleone",
+        "xTrafalgar",
+        "SweetTerror",
+        "MADJAY",
+        "KUNTEPER",
+        "KarinRiverside",
+        "LucashaZeno",
+        "Norsi",
+        "AYIBOGAN",
+        "PizoLLas"
+      ]
+    },
+    {
+      "date": "2026-02-22",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 0,
+      "sideDropCoins": 0,
+      "participants": [
+        "StanislavBoris",
+        "NetherW0n",
+        "NOTOR",
+        "DonVitoCarleone",
+        "xTrafalgar",
+        "SweetTerror",
+        "MADJAY",
+        "KUNTEPER",
+        "KarinRiverside",
+        "Zehir__",
+        "LucashaZeno",
+        "Norsi",
+        "AYIBOGAN",
+        "PizoLLas",
+        "0nLy"
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 0,
+      "sideDropCoins": 0,
+      "participants": [
+        "StanislavBoris",
+        "KarinRiverside",
+        "NetherW0n",
+        "LucashaZeno",
+        "NOTOR",
+        "xTrafalgar",
+        "AYIBOGAN",
+        "SweetTerror",
+        "MADJAY",
+        "PizoLLas",
+        "0nLy"
+      ]
+    },
+    {
+      "date": "2026-02-23",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 0,
+      "sideDropCoins": 1000000,
+      "participants": [
+        "StanislavBoris",
+        "KarinRiverside",
+        "NetherW0n",
+        "LucashaZeno",
+        "NOTOR",
+        "xTrafalgar",
+        "AYIBOGAN",
+        "SweetTerror",
+        "MADJAY",
+        "PizoLLas",
+        "0nLy"
+      ]
+    },
+    {
+      "date": "2026-02-25",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 0,
+      "sideDropCoins": 0,
+      "participants": [
+        "StanislavBoris",
+        "KarinRiverside",
+        "NetherW0n",
+        "LucashaZeno",
+        "NOTOR",
+        "xTrafalgar",
+        "AYIBOGAN",
+        "SweetTerror",
+        "MADJAY",
+        "PizoLLas",
+        "0nLy"
+      ]
+    },
+    {
+      "date": "2026-02-26",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 0,
+      "sideDropCoins": 0,
+      "participants": [
+        "StanislavBoris",
+        "KarinRiverside",
+        "NetherW0n",
+        "LucashaZeno",
+        "NOTOR",
+        "Norsi",
+        "xTrafalgar",
+        "AYIBOGAN",
+        "SweetTerror",
+        "MADJAY",
+        "PizoLLas",
+        "0nLy"
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "open": true,
+      "netCoins": 110000000,
+      "dropCoins": 0,
+      "sideDropCoins": 5000000,
+      "participants": [
+        "StanislavBoris",
+        "KarinRiverside",
+        "NetherW0n",
+        "LucashaZeno",
+        "NOTOR",
+        "xTrafalgar",
+        "AYIBOGAN",
+        "SweetTerror",
+        "MADJAY",
+        "PizoLLas",
+        "0nLy"
+      ]
+    }
+  ]
+}
